@@ -1,0 +1,25 @@
+<?php
+
+namespace App\Exceptions;
+
+use Exception;
+
+/**
+ * Materi 11: Exception Handling (Custom Exception)
+ * Menangani pelanggaran aturan bisnis reservasi kursi, kuota, dan kode promo.
+ */
+class TheaterBookingException extends Exception
+{
+    protected string $errorCode;
+
+    public function __construct(string $message, string $errorCode = 'BOOKING_ERROR', int $code = 422)
+    {
+        parent::__construct($message, $code);
+        $this->errorCode = $errorCode;
+    }
+
+    public function getErrorCode(): string
+    {
+        return $this->errorCode;
+    }
+}
