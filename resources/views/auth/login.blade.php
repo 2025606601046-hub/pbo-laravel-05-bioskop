@@ -1,4 +1,4 @@
-﻿@extends('layouts.app')
+@extends('layouts.app')
 
 @section('title', 'Login â€” LayarNusantara')
 
@@ -31,8 +31,8 @@
 
             <div class="mt-4 p-3 rounded bg-dark border border-secondary small">
                 <div class="fw-bold text-warning mb-1">Akun Demo Praktikum:</div>
-                <div><strong>Admin:</strong> admin@LayarNusantara.id / <code>password123</code></div>
-                <div><strong>Penonton:</strong> user@LayarNusantara.id / <code>password123</code></div>
+                <div><strong>Admin:</strong> admin@layarnusantara.id / <code>password123</code></div>
+                <div><strong>Penonton:</strong> user@layarnusantara.id / <code>password123</code></div>
             </div>
 
             <div class="text-center mt-3 small">

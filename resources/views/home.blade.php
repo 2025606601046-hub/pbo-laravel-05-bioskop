@@ -1,4 +1,4 @@
-﻿@extends('layouts.app')
+@extends('layouts.app')
 
 @section('title', 'LayarNusantara â€” Ruang Apresiasi Bioskop & Teater Independen')
 

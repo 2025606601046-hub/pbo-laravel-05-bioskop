@@ -1,4 +1,4 @@
-﻿<div class="row g-3">
+<div class="row g-3">
     <div class="col-md-8">
         <label class="form-label small">Judul Film / Lakon Teater</label>
         <input type="text" name="title" class="form-control" value="{{ old('title', $film->title ?? '') }}" required>

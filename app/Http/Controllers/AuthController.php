@@ -27,7 +27,7 @@ class AuthController extends Controller
         if (Auth::attempt($credentials, $request->boolean('remember'))) {
             $request->session()->regenerate();
             return redirect()->intended(route('dashboard'))
-                ->with('success', 'Selamat datang kembali di CineIndie, ' . Auth::user()->name . '!');
+                ->with('success', 'Selamat datang kembali di LayarNusantara, ' . Auth::user()->name . '!');
         }
 
         return back()->withErrors([

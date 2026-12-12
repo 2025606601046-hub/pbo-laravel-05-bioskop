@@ -1,4 +1,4 @@
-﻿<div class="row g-3">
+<div class="row g-3">
     <div class="col-md-7">
         <label class="form-label small">Nama Studio / Panggung</label>
         <input type="text" name="name" class="form-control" value="{{ old('name', $studio->name ?? '') }}" required>

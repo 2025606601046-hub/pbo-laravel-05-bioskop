@@ -1,4 +1,4 @@
-﻿@extends('layouts.app')
+@extends('layouts.app')
 
 @section('title', 'E-Ticket Digital â€” ' . $reservation->booking_code)
 

@@ -1,4 +1,4 @@
-﻿<div class="row g-3">
+<div class="row g-3">
     <div class="col-md-4">
         <label class="form-label small">Kode Voucher</label>
         <input type="text" name="code" class="form-control text-uppercase" value="{{ old('code', $promo->code ?? '') }}" required>

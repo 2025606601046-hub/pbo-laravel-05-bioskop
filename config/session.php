@@ -6,7 +6,7 @@ return [
     'expire_on_close' => false,
     'encrypt' => false,
     'files' => storage_path('framework/sessions'),
-    'cookie' => 'cineindie_session',
+    'cookie' => 'LayarNusantara_session',
     'path' => '/',
     'domain' => null,
     'secure' => false,

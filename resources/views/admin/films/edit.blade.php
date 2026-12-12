@@ -1,4 +1,4 @@
-﻿@extends('layouts.app')
+@extends('layouts.app')
 @section('title', 'Edit Film / Teater')
 @section('content')
 <div class="row justify-content-center">
